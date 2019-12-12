@@ -10,13 +10,14 @@ The class have:
 2. Getters and setters.
 
 3.function:
-* f(x)- Function that calculate the function value at x, return the function value at x.
-* initFromString- this method returns a function from a given string, return function.
-* tostring- Function that prints the complex_function as a string.
-* copy- create a new complex_function that identical to the original complex_function, return the new complex_function.
-* equal- Check if the excepted complex_function is equal to the original complex_function.
-         obj - the object(complex_function) we check if is equal to the original complex_function.
-         return true for equal, false for not equal.
-* Operations functions- plus, mul, div, max, min, comp.
+* **f(x)-** Function that calculate the function value at x, return the function value at x.
+* **initFromString-** this method returns a function from a given string, return function.
+* **tostring-** Function that prints the complex_function as a string.
+* **copy-** create a new complex_function that identical to the original complex_function, return the new 
+            complex_function.
+* **equal-** Check if the excepted complex_function is equal to the original complex_function.
+             obj - the object(complex_function) we check if is equal to the original complex_function.
+             return true for equal, false for not equal.
+* **Operations functions-** plus, mul, div, max, min, comp.
 
 additionally We also have "Unit test" for Complex Function.
