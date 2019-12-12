@@ -8,3 +8,5 @@ The project has 4 main classes: Monom, Polynom, ComplexFunctions and Function_GU
  
 **Function_GUI** - can hold a collection of functions, write and read the functions to file and show them on GUI.
 
+![ללא שם](https://user-images.githubusercontent.com/58184656/70723768-1f455900-1d02-11ea-9677-b34e08f3b409.png)
+
